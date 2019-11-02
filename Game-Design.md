@@ -1,4 +1,3 @@
-Welcome to the game-off-2019 wiki!
 # **TEMPLE FOX**
 ## Solve puzzles, avoid obstacles and get the treasure!
 
