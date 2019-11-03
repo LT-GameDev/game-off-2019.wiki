@@ -4,13 +4,11 @@
 Sneak through enemies or run on walls by changing form and avoid obstacles and solve puzzles to find the treasures hidden in the ancient temple!
 
 # **1. Game Idea**
-----------
 
 The main goal of the player in the game is to reach the treasure inside the temple. Levels of the game (Interior of the temple) are going to have a single correct path and will force the player to solve a small puzzle. Challenges the game will introduce are going to be enemies that player needs to sneak through, obstacles the player needs to avoid and platforming areas.
 The main character is going to be a Nine-Tailed Fox that can transform between half-human and fox form. Each form is going to provide different mechanics the player will need to utilize in order to overcome obstacles and challenges.
 
 # 2. Gameplay
-----------
 
 **1. Sneaking (Fox Form):**    
 
